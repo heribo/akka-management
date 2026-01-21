@@ -23,7 +23,7 @@ lazy val `akka-management-root` = project
     `integration-test-marathon-api-docker`,
     `cluster-http`,
     `cluster-bootstrap`,
-    docs
+    // docs
   )
   .settings(
     parallelExecution in GlobalScope := false,
@@ -227,6 +227,7 @@ lazy val `integration-test-local` = project
   )
   .enablePlugins(JavaAppPackaging, AshScriptPlugin)
 
+/*
 lazy val docs = project
   .in(file("docs"))
   .enablePlugins(AkkaParadoxPlugin, ParadoxSitePlugin, PreprocessPlugin, PublishRsyncPlugin)
@@ -260,3 +261,4 @@ lazy val docs = project
     publishRsyncArtifact := makeSite.value -> "www/",
     publishRsyncHost := "akkarepo@gustav.akka.io"
   )
+*/
